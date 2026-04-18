@@ -1,0 +1,1 @@
+NULL_CONFIDENCE: float = -1.0
